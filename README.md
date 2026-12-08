@@ -1,17 +1,16 @@
 # E-commerce Automation Framework
 
-A Java-based test automation framework for UI and API testing, built using Selenium WebDriver, TestNG, Cucumber BDD, Maven, and REST Assured.
+A Java-based test automation framework for UI and API testing, built using Selenium WebDriver, TestNG, Maven, and REST Assured.
 
 ## Technologies Used
 
 - Java
 - Selenium WebDriver
 - TestNG
-- Cucumber BDD
 - REST Assured
 - Maven
 - Page Object Model (POM)
-- Cucumber HTML reporting
+- TestNG HTML reports
 
 ## Project Features
 
@@ -25,12 +24,6 @@ A Java-based test automation framework for UI and API testing, built using Selen
 - HTTP GET request testing
 - HTTP status code validation
 - JSON response field validation
-
-### BDD and Reporting
-- Gherkin feature files
-- Cucumber step definitions
-- TestNG-based Cucumber runner
-- Cucumber HTML report
 
 ## Application Under Test
 
@@ -52,23 +45,17 @@ API practice endpoint: https://jsonplaceholder.typicode.com/users/1
 2. Import it into Eclipse as an existing Maven project.
 3. Update Maven dependencies.
 4. Run individual test classes using **Run As → TestNG Test**.
-5. Run `runners.TestRunner` as a TestNG test to execute the Cucumber scenario.
-6. Open `target/cucumber-reports/cucumber.html` after running the Cucumber test to view the report.
+5. Or run the full suite from the project root with `mvn test`.
+6. View the TestNG reports in `test-output/` (Eclipse) or `target/surefire-reports/` (Maven).
 
 ## Project Structure
 
 ```text
 src/test/java/
-├── features/
-│   └── Login.feature
 ├── pages/
 │   ├── LoginPage.java
 │   ├── ProductsPage.java
 │   └── CheckoutPage.java
-├── runners/
-│   └── TestRunner.java
-├── stepdefinitions/
-│   └── LoginSteps.java
 └── tests/
     ├── LoginTest.java
     ├── ProductTest.java
